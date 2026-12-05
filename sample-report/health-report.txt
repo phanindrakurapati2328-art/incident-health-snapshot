@@ -1,31 +1,154 @@
 ========================================
        INCIDENT HEALTH SNAPSHOT
 ========================================
-Hostname: linux-server
-Generated: 2026-12-05 10:30:00
+Hostname: escbash-lab
+Generated: 2026-12-05 12:46:52
 
 ===== SYSTEM UPTIME AND LOAD =====
-System uptime and load information
+ 12:46:52 up 1 min,  0 user,  load average: 0.00, 0.00, 0.00
 Check status: SUCCESS
 
 ===== MEMORY USAGE =====
-Memory usage information
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       338Mi       3.5Gi       988Ki       200Mi       3.5Gi
+Swap:             0B          0B          0B
 Check status: SUCCESS
 
 ===== RUNNING PROCESSES =====
-Running process information
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.5  0.3  21340 12468 ?        Ss   12:45   0:00 /sbin/init
+root           2  0.0  0.0      0     0 ?        S    12:45   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        I<   12:45   0:00 [rcu_gp]
+root           4  0.0  0.0      0     0 ?        I<   12:45   0:00 [rcu_par_gp]
+root           5  0.0  0.0      0     0 ?        I<   12:45   0:00 [slub_flushwq]
+root           6  0.0  0.0      0     0 ?        I<   12:45   0:00 [netns]
+root           7  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/0:0-events]
+root           8  0.0  0.0      0     0 ?        I<   12:45   0:00 [kworker/0:0H-events_highpri]
+root           9  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/u4:0-events_unbound]
+root          10  0.0  0.0      0     0 ?        I<   12:45   0:00 [mm_percpu_wq]
+root          11  0.0  0.0      0     0 ?        I    12:45   0:00 [rcu_tasks_kthread]
+root          12  0.0  0.0      0     0 ?        I    12:45   0:00 [rcu_tasks_trace_kthread]
+root          13  0.0  0.0      0     0 ?        S    12:45   0:00 [ksoftirqd/0]
+root          14  0.0  0.0      0     0 ?        I    12:45   0:00 [rcu_preempt]
+root          15  0.0  0.0      0     0 ?        S    12:45   0:00 [migration/0]
+root          16  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/0:1-events]
+root          17  0.0  0.0      0     0 ?        S    12:45   0:00 [cpuhp/0]
+root          18  0.0  0.0      0     0 ?        S    12:45   0:00 [cpuhp/1]
+root          19  0.1  0.0      0     0 ?        S    12:45   0:00 [migration/1]
+root          20  0.0  0.0      0     0 ?        S    12:45   0:00 [ksoftirqd/1]
+root          21  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/1:0-mm_percpu_wq]
+root          22  0.0  0.0      0     0 ?        I<   12:45   0:00 [kworker/1:0H-kblockd]
+root          24  0.1  0.0      0     0 ?        I    12:45   0:00 [kworker/u4:1-events_unbound]
+root          25  0.0  0.0      0     0 ?        S    12:45   0:00 [kdevtmpfs]
+root          26  0.0  0.0      0     0 ?        I<   12:45   0:00 [inet_frag_wq]
+root          27  0.0  0.0      0     0 ?        S    12:45   0:00 [kauditd]
+root          28  0.0  0.0      0     0 ?        S    12:45   0:00 [khungtaskd]
+root          29  0.0  0.0      0     0 ?        S    12:45   0:00 [oom_reaper]
+root          30  0.0  0.0      0     0 ?        I<   12:45   0:00 [writeback]
+root          31  0.0  0.0      0     0 ?        S    12:45   0:00 [kcompactd0]
+root          32  0.0  0.0      0     0 ?        SN   12:45   0:00 [ksmd]
+root          33  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/1:1-cgroup_release]
+root          34  0.0  0.0      0     0 ?        SN   12:45   0:00 [khugepaged]
+root          35  0.0  0.0      0     0 ?        I<   12:45   0:00 [kintegrityd]
+root          36  0.0  0.0      0     0 ?        I<   12:45   0:00 [kblockd]
+root          37  0.0  0.0      0     0 ?        I<   12:45   0:00 [blkcg_punt_bio]
+root          38  0.0  0.0      0     0 ?        S    12:45   0:00 [watchdogd]
+root          39  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/u4:2-events_unbound]
+root          40  0.0  0.0      0     0 ?        I<   12:45   0:00 [rpciod]
+root          41  0.0  0.0      0     0 ?        I<   12:45   0:00 [kworker/0:1H-kblockd]
+root          42  0.0  0.0      0     0 ?        I<   12:45   0:00 [xprtiod]
+root          43  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/u4:3-events_unbound]
+root          44  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/u4:4-writeback]
+root          53  0.0  0.0      0     0 ?        S    12:45   0:00 [kswapd0]
+root          71  0.0  0.0      0     0 ?        I<   12:45   0:00 [nfsiod]
+root          73  0.0  0.0      0     0 ?        I<   12:45   0:00 [xfsalloc]
+root          74  0.0  0.0      0     0 ?        I<   12:45   0:00 [xfs_mru_cache]
+root          76  0.0  0.0      0     0 ?        I<   12:45   0:00 [kthrotld]
+root          79  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/0:2-rcu_gp]
+root          83  0.0  0.0      0     0 ?        S    12:45   0:00 [irq/24-ACPI:Ged]
+root          84  0.0  0.0      0     0 ?        S    12:45   0:00 [irq/25-ACPI:Ged]
+root         136  0.0  0.0      0     0 ?        I<   12:45   0:00 [iscsi_conn_clea]
+root         176  0.0  0.0      0     0 ?        I<   12:45   0:00 [mld]
+root         177  0.0  0.0      0     0 ?        I<   12:45   0:00 [ipv6_addrconf]
+root         188  0.0  0.0   1004     4 ?        S    12:45   0:00 bpfilter_umh
+root         189  0.0  0.0      0     0 ?        I<   12:45   0:00 [kstrp]
+root         194  0.0  0.0      0     0 ?        I<   12:45   0:00 [zswap-shrink]
+root         195  0.0  0.0      0     0 ?        I<   12:45   0:00 [kworker/u5:0]
+root         249  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/0:3]
+root         272  0.0  0.0      0     0 ?        I<   12:45   0:00 [kworker/1:1H-kblockd]
+root         273  0.0  0.0      0     0 ?        S    12:45   0:00 [jbd2/vda-8]
+root         274  0.0  0.0      0     0 ?        I<   12:45   0:00 [ext4-rsv-conver]
+root         296  0.0  0.2  33964 10732 ?        S<s  12:45   0:00 /usr/lib/systemd/systemd-journald
+root         322  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/1:2-cgroup_release]
+root         324  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/1:3-cgroup_free]
+root         325  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/1:4-cgroup_free]
+root         326  0.0  0.0      0     0 ?        I    12:45   0:00 [kworker/1:5-cgwb_release]
+root         664  0.0  0.1  24132  6164 ?        Ss   12:45   0:00 /usr/lib/systemd/systemd-udevd
+systemd+     678  0.0  0.2  21596 12060 ?        Ss   12:45   0:00 /usr/lib/systemd/systemd-resolved
+systemd+     679  0.0  0.1  91032  6456 ?        Ssl  12:45   0:00 /usr/lib/systemd/systemd-timesyncd
+root         708  0.0  0.0   4240  2596 ?        Ss   12:45   0:00 /usr/sbin/cron -f -P
+message+     709  0.0  0.1   9444  5100 ?        Ss   12:45   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         711  1.0  2.3 1505924 94972 ?       Rsl  12:45   0:01 /usr/bin/falco -o engine.kind=modern_ebpf
+root         712  0.1  1.9 1337316 78528 ?       Ssl  12:45   0:00 /usr/bin/falcoctl artifact follow --allowed-types=rulesfile
+root         718  0.0  0.1  17524  6612 ?        Ss   12:45   0:00 /usr/lib/systemd/systemd-logind
+root         723  0.0  0.0   3120  1076 tty1     Ss+  12:45   0:00 /sbin/agetty -o -p -- \u --noclear - linux
+root         724  0.0  0.0   6392  3852 ttyS0    Ss   12:45   0:00 /bin/login -p --
+syslog       740  0.0  0.1 222512  5312 ?        Ssl  12:45   0:00 /usr/sbin/rsyslogd -n -iNONE
+root         744  0.0  0.2  12024  8260 ?        Ss   12:45   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root         750  0.0  0.0  11164   976 ?        Ss   12:45   0:00 nginx: master process /usr/sbin/nginx -g daemon on; master_process on;
+www-data     751  0.0  0.1  12888  4192 ?        S    12:45   0:00 nginx: worker process
+www-data     752  0.0  0.1  12888  4192 ?        S    12:45   0:00 nginx: worker process
+root         810  0.0  0.1   5920  5096 ttyS0    S+   12:45   0:00 -bash
+root         885  0.0  0.2  14132  9592 ?        Ss   12:45   0:00 sshd: root@pts/0
+root         889  0.0  0.1   6056  5232 pts/0    Ss   12:45   0:00 -bash
+root         948  0.0  0.0   6056  3800 pts/0    S+   12:46   0:00 -bash
+root         953  0.0  0.1   8336  4216 pts/0    R+   12:46   0:00 ps aux
 Check status: SUCCESS
 
 ===== DISK USAGE =====
-Filesystem disk usage information
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       5.9G  1.6G  4.1G  28% /
+tmpfs           2.0G     0  2.0G   0% /dev/shm
+tmpfs           787M  212K  787M   1% /run
+tmpfs           5.0M     0  5.0M   0% /run/lock
+tmpfs           2.0G   12K  2.0G   1% /tmp
+tmpfs           2.0G  4.0K  2.0G   1% /var/lib/systemd
 Check status: SUCCESS
 
 ===== LARGEST ITEMS UNDER /var =====
-Largest files and directories information
+72M	/var
+59M	/var/lib
+44M	/var/lib/apt/lists
+44M	/var/lib/apt
+30M	/var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_noble_universe_binary-amd64_Packages.lz4
+16M	/var/lib/dpkg
+15M	/var/lib/dpkg/info
+8.7M	/var/log
+8.1M	/var/log/journal/6acd482830ec4ce6b52a0d7c7eefbfff
+8.1M	/var/log/journal
+8.0M	/var/log/journal/6acd482830ec4ce6b52a0d7c7eefbfff/system.journal
+3.6M	/var/cache
+3.5M	/var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_noble-updates_universe_binary-amd64_Packages.lz4
+2.9M	/var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_noble_main_binary-amd64_Packages.lz4
+2.5M	/var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_noble-security_universe_binary-amd64_Packages.lz4
+2.5M	/var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_noble-updates_main_binary-amd64_Packages.lz4
+2.0M	/var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_noble-security_main_binary-amd64_Packages.lz4
+1.8M	/var/cache/man
+1.6M	/var/cache/debconf
+848K	/var/cache/man/index.db
 Check status: SUCCESS
 
 ===== LISTENING NETWORK PORTS =====
-Listening network ports information
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                                                      
+udp   UNCONN 0      0         127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=678,fd=15))                                   
+udp   UNCONN 0      0         127.0.0.53:53        0.0.0.0:*    users:(("systemd-resolve",pid=678,fd=13))                                   
+tcp   LISTEN 0      511          0.0.0.0:80        0.0.0.0:*    users:(("nginx",pid=752,fd=5),("nginx",pid=751,fd=5),("nginx",pid=750,fd=5))
+tcp   LISTEN 0      4096         0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=744,fd=3),("systemd",pid=1,fd=60))                       
+tcp   LISTEN 0      5            0.0.0.0:8765      0.0.0.0:*    users:(("falco",pid=711,fd=7))                                              
+tcp   LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=678,fd=16))                                   
+tcp   LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=678,fd=14))                                   
+tcp   LISTEN 0      511             [::]:80           [::]:*    users:(("nginx",pid=752,fd=6),("nginx",pid=751,fd=6),("nginx",pid=750,fd=6))
+tcp   LISTEN 0      4096            [::]:22           [::]:*    users:(("sshd",pid=744,fd=4),("systemd",pid=1,fd=62))                       
 Check status: SUCCESS
 
 ========================================
@@ -34,3 +157,4 @@ Check status: SUCCESS
 Successful checks: 6
 Failed checks: 0
 Report location: /tmp/health-report.txt
+Completed: 2026-12-05 12:46:52
