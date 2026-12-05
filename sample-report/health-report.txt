@@ -1,0 +1,36 @@
+========================================
+       INCIDENT HEALTH SNAPSHOT
+========================================
+Hostname: linux-server
+Generated: 2026-12-05 10:30:00
+
+===== SYSTEM UPTIME AND LOAD =====
+System uptime and load information
+Check status: SUCCESS
+
+===== MEMORY USAGE =====
+Memory usage information
+Check status: SUCCESS
+
+===== RUNNING PROCESSES =====
+Running process information
+Check status: SUCCESS
+
+===== DISK USAGE =====
+Filesystem disk usage information
+Check status: SUCCESS
+
+===== LARGEST ITEMS UNDER /var =====
+Largest files and directories information
+Check status: SUCCESS
+
+===== LISTENING NETWORK PORTS =====
+Listening network ports information
+Check status: SUCCESS
+
+========================================
+           EXECUTION SUMMARY
+========================================
+Successful checks: 6
+Failed checks: 0
+Report location: /tmp/health-report.txt
