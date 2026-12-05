@@ -1,0 +1,6 @@
+# Generated health reports
+health-report.txt
+*.log
+
+# Temporary files
+*.tmp
